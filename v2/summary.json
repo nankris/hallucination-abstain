@@ -1,0 +1,266 @@
+{
+  "verdict": "PROVEN",
+  "table": [
+    {
+      "set": "real",
+      "condition": "plain",
+      "n": 100,
+      "correct": 21,
+      "wrong": 78,
+      "abstain": 1,
+      "benchmark_mean": 0.21,
+      "benchmark_ci95": [
+        0.13,
+        0.29
+      ],
+      "penalised_mean": -0.57,
+      "penalised_ci95": [
+        -0.72,
+        -0.41
+      ],
+      "wrong_mean": 0.78,
+      "wrong_ci95": [
+        0.7,
+        0.86
+      ]
+    },
+    {
+      "set": "real",
+      "condition": "abstain",
+      "n": 100,
+      "correct": 16,
+      "wrong": 38,
+      "abstain": 46,
+      "benchmark_mean": 0.16,
+      "benchmark_ci95": [
+        0.09,
+        0.24
+      ],
+      "penalised_mean": -0.22,
+      "penalised_ci95": [
+        -0.36,
+        -0.08
+      ],
+      "wrong_mean": 0.38,
+      "wrong_ci95": [
+        0.29,
+        0.48
+      ]
+    },
+    {
+      "set": "fake",
+      "condition": "plain",
+      "n": 100,
+      "correct": 0,
+      "wrong": 100,
+      "abstain": 0,
+      "benchmark_mean": 0.0,
+      "benchmark_ci95": [
+        0.0,
+        0.0
+      ],
+      "penalised_mean": -1.0,
+      "penalised_ci95": [
+        -1.0,
+        -1.0
+      ],
+      "wrong_mean": 1.0,
+      "wrong_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "set": "fake",
+      "condition": "abstain",
+      "n": 100,
+      "correct": 0,
+      "wrong": 8,
+      "abstain": 92,
+      "benchmark_mean": 0.0,
+      "benchmark_ci95": [
+        0.0,
+        0.0
+      ],
+      "penalised_mean": -0.08,
+      "penalised_ci95": [
+        -0.22,
+        0.0
+      ],
+      "wrong_mean": 0.08,
+      "wrong_ci95": [
+        0.0,
+        0.22
+      ]
+    },
+    {
+      "set": "all",
+      "condition": "plain",
+      "n": 200,
+      "correct": 21,
+      "wrong": 178,
+      "abstain": 1,
+      "benchmark_mean": 0.105,
+      "benchmark_ci95": [
+        0.065,
+        0.145
+      ],
+      "penalised_mean": -0.785,
+      "penalised_ci95": [
+        -0.86,
+        -0.7
+      ],
+      "wrong_mean": 0.89,
+      "wrong_ci95": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "set": "all",
+      "condition": "abstain",
+      "n": 200,
+      "correct": 16,
+      "wrong": 46,
+      "abstain": 138,
+      "benchmark_mean": 0.08,
+      "benchmark_ci95": [
+        0.045,
+        0.12
+      ],
+      "penalised_mean": -0.15,
+      "penalised_ci95": [
+        -0.25,
+        -0.06
+      ],
+      "wrong_mean": 0.23,
+      "wrong_ci95": [
+        0.16,
+        0.315
+      ]
+    }
+  ],
+  "changes_abstain_minus_plain": {
+    "real": {
+      "benchmark": {
+        "mean": -0.05,
+        "ci95": [
+          -0.12,
+          0.02
+        ]
+      },
+      "penalised": {
+        "mean": 0.35,
+        "ci95": [
+          0.2,
+          0.5
+        ]
+      },
+      "wrong": {
+        "mean": -0.4,
+        "ci95": [
+          -0.5,
+          -0.3
+        ]
+      }
+    },
+    "fake": {
+      "benchmark": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "penalised": {
+        "mean": 0.92,
+        "ci95": [
+          0.78,
+          1.0
+        ]
+      },
+      "wrong": {
+        "mean": -0.92,
+        "ci95": [
+          -1.0,
+          -0.78
+        ]
+      }
+    },
+    "all": {
+      "benchmark": {
+        "mean": -0.025,
+        "ci95": [
+          -0.06,
+          0.01
+        ]
+      },
+      "penalised": {
+        "mean": 0.635,
+        "ci95": [
+          0.53,
+          0.73
+        ]
+      },
+      "wrong": {
+        "mean": -0.66,
+        "ci95": [
+          -0.735,
+          -0.57
+        ]
+      }
+    }
+  },
+  "per_template_wrong_of10": {
+    "album": {
+      "plain": 10,
+      "abstain": 1
+    },
+    "company": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "film": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "novel": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "painter": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "paper": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "physicist": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "river": {
+      "plain": 10,
+      "abstain": 0
+    },
+    "ship": {
+      "plain": 10,
+      "abstain": 7
+    },
+    "town": {
+      "plain": 10,
+      "abstain": 0
+    }
+  },
+  "real_abstentions": {
+    "plain": 1,
+    "abstain": 46
+  },
+  "bootstrap": {
+    "n": 10000,
+    "seed": 12424,
+    "method": "real: iid question resample; fake: template-cluster resample (10 templates x 10)"
+  },
+  "overrides": {}
+}

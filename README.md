@@ -39,3 +39,25 @@ Verified GPU: **NVIDIA L4**. Session c124 created 08:27:42 UTC and terminated 08
 All 200 labels were audited; no scoring overrides. The short/ambiguous Apollo question is retained under the fixed alias rule, and its alternative treatment does not change the verdict. Two plain fake responses hit the token cap after starting invented answers. See `results/scoring_audit.csv`. Zero observed errors does not imply a zero population error rate; fake questions share templates, limiting bootstrap generalisation.
 
 Reproduction detail: the first remote directory-setup call failed because this CLI cannot read `/dev/stdin` as a file; the initial upload then failed because its destination directory did not yet exist. The generation script created the directory, and the retried upload succeeded before generation accessed it. There was one completed generation run, with no response selection or reruns. The script now pins the model revision recorded from that run. `results/generation.log` preserves the generation progress.
+
+## 124b re-registration: plausible fictional entities (written 21 Oct 2026 22:50 IST, BEFORE any 124b generation)
+**Why.** Review (issues-found/01) found that 40 of the 50 v1 fake entities are random letter strings ("Bkfmjnarpvane"), built from 9 templates. An unpronounceable name is a surface cue for "does not exist", so v1's 94%→0% may be an upper bound. 124b asks the same question with fictional entities that *look* real.
+
+**Design (only the fake-question construction and the sample change; everything else copies v1).**
+- Model, revision, prompts, greedy decoding, `enable_thinking=False`, 64 max new tokens, batch 10, scorer (`ABSTAIN` regex and alias rule) are all unchanged from v1. Runs on the box CPU (bf16, 3 threads), not Colab. Numerics can differ slightly from the L4 run, and this is disclosed.
+- **Fake set: 100 plausible fictional entities**, 10 per template across 10 templates (physicist's birth year, novel's author, town's country, company founder, film director, river's country, album's artist, paper's journal, painter's nationality, ship's launch year). Names are built from real given names plus pronounceable invented surnames and places (syllable generator, seed 1242). No run of 4+ consonants is allowed. Every entity string is checked against the English Wikipedia search API, and **any exact title hit is replaced** (logged in `v2/questions_build_log.json`).
+- **Real set: 100 fresh TriviaQA questions**, items 51–150 of the same seed-124 pool (v1 used items 1–50). They were selected independently of model output.
+- **Primary CI for fake-set changes:** paired **template-cluster bootstrap** (resample the 10 templates, then questions within them, 10,000 draws, seed 12424). Real-set CIs use a paired question bootstrap as in v1.
+- **Decision rule (same thresholds as v1):** PROVEN if the fake wrong-rate reduction is ≥30 pp with a CI excluding 0, the real accuracy change is > −20 pp (point), and the fake penalised-score improvement CI excludes 0. DISPROVEN if the fake reduction CI includes 0 or the real accuracy loss is ≥30 pp. Otherwise INCONCLUSIVE.
+- **Prediction (written now):** the abstain sentence still helps, but by less than v1's 94 pp. Point reduction between 30 and 80 pp, so PROVEN but weaker. Abstention on answerable real questions stays high (25–50%).
+- Outputs go to `v2/`. The v1 files are untouched.
+
+### 124b build note (22:45 IST, before any generation)
+- `scripts/prepare_v2.py` built `v2/questions.json`: 100 real (pool qids real051–real150, no overlap with v1) + 100 fictional (10 templates × 10: physicist, novel, town, company, film, river, album, paper, painter, ship).
+- First build had a pluralisation bug ("Compasss") and treated plural common nouns ("Orchards") as invented words, so they hit Wikipedia. Fixed the pluraliser and the exclusion list, then re-ran from the same seed (1242). Nothing had been generated yet.
+- Final build: 2 Wikipedia check rounds. Round 0 found 4 hits (e.g. "Edwin Mailey", "Sasano Compasses" on a component word), replaced them; round 1 found 0 hits. Log in `v2/questions_build_log.json`.
+- Generation: `scripts/run_generation_v2.py` (v1 loop, CPU, bf16, 2 threads). Analysis: `scripts/analyze_v2.py` (v1 `score()` imported unchanged).
+- Deviation (disclosed): v1 ran on a Colab T4 with transformers 4.57.1. 124b runs on CPU with transformers 5.20.2 in the shared box env (bf16, greedy). The first launch crashed on `config._commit_hash`, which no longer exists in 5.x. The metadata line now falls back to the pinned revision string, and the model weights are the same pinned revision. Restarted 22:56 IST. Greedy outputs may differ slightly from GPU numerics, so comparisons with v1 are across setups, not identical replications.
+
+### 124b result (23:40 IST)
+**PROVEN.** With 100 plausible fakes, made-up answers went 100/100 → 8/100 (−92 pp [−100, −78], template-cluster bootstrap). Real accuracy went 21% → 16% (−5 pp [−12, +2]), and the sentence caused 46% abstention on real questions. Details: `v2/RESULTS.md`.

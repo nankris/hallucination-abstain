@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.20.2",
+  "device": "cpu",
+  "threads": 2,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "enable_thinking": false,
+    "batch_size": 10
+  },
+  "start_unix": 1792603472.629575,
+  "elapsed_seconds": 2216.7358345985413
+}
