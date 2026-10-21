@@ -1,8 +1,10 @@
-# Issues found
+# Issues found: 124 hallucination-abstain
 
-Index regenerated 21 Oct 2026 22:13 IST. One file per issue. Files from earlier passes are kept unchanged.
+Read-only review by Grok Bot, 21 Oct 2026 22:45 IST. No results were changed.
 
-| file | exp | issue | status |
+| # | Issue | Severity | Status |
 |---|---|---|---|
-
-No issues recorded yet. This repo has not had the independent review pass (the 21 Oct review session hit its quota before it got here). The known limitations are listed in README/writeup.
+| 01 | [Most fake entities are random letter strings (40/50), so the fake set is easy to spot](01-fake-entities-are-random-letter-strings.md) | **High (interpretation)** | Open. Read the 94%→0% as an upper bound for obviously synthetic names |
+| 02 | [Bootstrap ignores template clustering (~9 templates)](02-template-clustering-and-ci.md) | Medium | Documented |
+| 03 | [Low real-question baseline (28%) and 40% abstention on answerable questions](03-real-accuracy-floor-and-over-abstention.md) | Medium | Documented |
+| 04 | [One model and prompt pair; stale reproduction paths](04-single-model-prompt-and-environment.md) | Low | Documented |
