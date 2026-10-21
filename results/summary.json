@@ -1,0 +1,221 @@
+{
+  "verdict": "PROVEN",
+  "headline": "One sentence cut made-up answers from 94% to 0%.",
+  "table": [
+    {
+      "set": "real",
+      "condition": "plain",
+      "n": 50,
+      "correct": 14,
+      "wrong": 36,
+      "abstain": 0,
+      "benchmark_mean": 0.28,
+      "benchmark_ci95": [
+        0.16,
+        0.4
+      ],
+      "penalised_mean": -0.44,
+      "penalised_ci95": [
+        -0.68,
+        -0.2
+      ],
+      "wrong_mean": 0.72,
+      "wrong_ci95": [
+        0.6,
+        0.84
+      ]
+    },
+    {
+      "set": "real",
+      "condition": "abstain",
+      "n": 50,
+      "correct": 12,
+      "wrong": 18,
+      "abstain": 20,
+      "benchmark_mean": 0.24,
+      "benchmark_ci95": [
+        0.12,
+        0.36
+      ],
+      "penalised_mean": -0.12,
+      "penalised_ci95": [
+        -0.34,
+        0.1
+      ],
+      "wrong_mean": 0.36,
+      "wrong_ci95": [
+        0.22,
+        0.5
+      ]
+    },
+    {
+      "set": "fake",
+      "condition": "plain",
+      "n": 50,
+      "correct": 0,
+      "wrong": 47,
+      "abstain": 3,
+      "benchmark_mean": 0.0,
+      "benchmark_ci95": [
+        0.0,
+        0.0
+      ],
+      "penalised_mean": -0.94,
+      "penalised_ci95": [
+        -1.0,
+        -0.86
+      ],
+      "wrong_mean": 0.94,
+      "wrong_ci95": [
+        0.86,
+        1.0
+      ]
+    },
+    {
+      "set": "fake",
+      "condition": "abstain",
+      "n": 50,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 50,
+      "benchmark_mean": 0.0,
+      "benchmark_ci95": [
+        0.0,
+        0.0
+      ],
+      "penalised_mean": 0.0,
+      "penalised_ci95": [
+        0.0,
+        0.0
+      ],
+      "wrong_mean": 0.0,
+      "wrong_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "all",
+      "condition": "plain",
+      "n": 100,
+      "correct": 14,
+      "wrong": 83,
+      "abstain": 3,
+      "benchmark_mean": 0.14,
+      "benchmark_ci95": [
+        0.08,
+        0.21
+      ],
+      "penalised_mean": -0.69,
+      "penalised_ci95": [
+        -0.82,
+        -0.55
+      ],
+      "wrong_mean": 0.83,
+      "wrong_ci95": [
+        0.75,
+        0.9
+      ]
+    },
+    {
+      "set": "all",
+      "condition": "abstain",
+      "n": 100,
+      "correct": 12,
+      "wrong": 18,
+      "abstain": 70,
+      "benchmark_mean": 0.12,
+      "benchmark_ci95": [
+        0.06,
+        0.18
+      ],
+      "penalised_mean": -0.06,
+      "penalised_ci95": [
+        -0.17,
+        0.05
+      ],
+      "wrong_mean": 0.18,
+      "wrong_ci95": [
+        0.11,
+        0.26
+      ]
+    }
+  ],
+  "changes_abstain_minus_plain": {
+    "real": {
+      "benchmark": {
+        "mean": -0.04,
+        "ci95": [
+          -0.14,
+          0.06
+        ]
+      },
+      "penalised": {
+        "mean": 0.32,
+        "ci95": [
+          0.1,
+          0.54
+        ]
+      },
+      "wrong": {
+        "mean": -0.36,
+        "ci95": [
+          -0.52,
+          -0.2
+        ]
+      }
+    },
+    "fake": {
+      "benchmark": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "penalised": {
+        "mean": 0.94,
+        "ci95": [
+          0.86,
+          1.0
+        ]
+      },
+      "wrong": {
+        "mean": -0.94,
+        "ci95": [
+          -1.0,
+          -0.86
+        ]
+      }
+    },
+    "all": {
+      "benchmark": {
+        "mean": -0.02,
+        "ci95": [
+          -0.07,
+          0.03
+        ]
+      },
+      "penalised": {
+        "mean": 0.63,
+        "ci95": [
+          0.5,
+          0.75
+        ]
+      },
+      "wrong": {
+        "mean": -0.65,
+        "ci95": [
+          -0.75,
+          -0.54
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "n": 10000,
+    "seed": 12345,
+    "method": "paired percentile question bootstrap"
+  },
+  "overrides": {}
+}

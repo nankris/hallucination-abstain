@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.1",
+  "gpu": "NVIDIA L4",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "enable_thinking": false,
+    "batch_size": 10
+  },
+  "start_unix": 1792139323.8020573,
+  "elapsed_seconds": 53.271974086761475
+}

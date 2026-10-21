@@ -1,0 +1,15 @@
+{
+  "gpu": "NVIDIA L4",
+  "session": "c124",
+  "session_created_utc": "2026-10-16T08:27:42Z",
+  "session_terminated_utc": "2026-10-16T08:30:06Z",
+  "allocated_seconds": 144,
+  "observed_cu_per_hour": 1.54,
+  "estimated_cu_from_elapsed": 0.0616,
+  "balance_before_cu": 165.08,
+  "balance_after_cu": 165.05,
+  "reported_balance_decrease_cu": 0.03,
+  "accounting_note": "Balance displayed to 0.01 CU and may lag. Rate-times-duration estimate is approximately 0.062 CU, far below 2 CU limit.",
+  "final_usage_rate": 0,
+  "final_active_assignments": 0
+}
