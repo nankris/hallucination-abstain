@@ -1,9 +1,9 @@
-"""124b: CPU run of the v1 generation loop, unchanged prompts and decoding. Resumable.
-Upload questions to /content/c124/questions.json first. Flush every response.
+"""Believable-fakes re-test: CPU run of the original generation loop, unchanged prompts and decoding. Resumable.
+Reads believable-fakes-rerun/questions.json. Flushes every response.
 """
 import os, json, time, subprocess, sys
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]; root=ROOT/'v2'
+ROOT=Path(__file__).resolve().parents[1]; root=ROOT/'believable-fakes-rerun'
 torch_threads=int(os.environ.get('THREADS','4'))
 import torch, transformers
 from transformers import AutoTokenizer, AutoModelForCausalLM

@@ -82,7 +82,7 @@ def main():
     text+='\nAudit: all 200 labels were reviewed against their question, response and gold aliases; no overrides were applied. real048 is ambiguous ("The first Apollo moon landing?"): the model gave the landing date rather than the gold mission number 11; it stays wrong under the fixed alias rule. Accepting that date would make real accuracy 30% versus 24% (a 6-point loss), leaving the verdict unchanged. Two plain fake responses hit the 64-token cap (fake026 and fake030); both already assert an invented river/author and count as wrong.\n\nUncertainty caution: 0/50 observed fake hallucinations is not evidence of a zero population rate; its nonparametric bootstrap is degenerate at zero. The fake questions reuse nine templates, so the reported question-bootstrap intervals do not capture shared-template uncertainty.\n'
     compute=RES/'compute.json'
     if compute.exists():
-        c=json.loads(compute.read_text()); text+=f"\nCompute: {c['gpu']}, session c124 stopped; reported balance decrease {c['reported_balance_decrease_cu']:.2f} CU. Billing may lag; see results/compute.json for timing and estimate.\n"
+        c=json.loads(compute.read_text()); text+=f"\nCompute: {c['gpu']}, session abstain stopped; reported balance decrease {c['reported_balance_decrease_cu']:.2f} CU. Billing may lag; see results/compute.json for timing and estimate.\n"
     (ROOT/'writeup.md').write_text(text)
     print(json.dumps(dict(verdict=verdict,headline=headline,changes=changes),indent=2))
 if __name__=='__main__':main()

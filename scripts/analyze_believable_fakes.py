@@ -1,20 +1,20 @@
-"""124b analysis: v1 scorer (imported unchanged), template-cluster bootstrap for fake items (seed 12424), iid for real; same v1 thresholds."""
+"""Believable-fakes re-test analysis: original scorer (imported unchanged), template-cluster bootstrap for fake items (seed 12424), iid for real; same thresholds as the original run."""
 import json, csv, sys
 from pathlib import Path
 import numpy as np
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 sys.path.insert(0,str(Path(__file__).parent)); from analyze import score
-ROOT=Path(__file__).resolve().parents[1]; V2=ROOT/'v2'
-qs=json.loads((V2/'questions.json').read_text()); L={q['qid']:q for q in qs}
-raw=[json.loads(x) for x in (V2/'raw_generations.jsonl').read_text().splitlines()]
+ROOT=Path(__file__).resolve().parents[1]; RERUN=ROOT/'believable-fakes-rerun'
+qs=json.loads((RERUN/'questions.json').read_text()); L={q['qid']:q for q in qs}
+raw=[json.loads(x) for x in (RERUN/'raw_generations.jsonl').read_text().splitlines()]
 keys={(r['qid'],r['condition']) for r in raw}; assert len(keys)==400, f'incomplete: {len(keys)}/400'
-ov=json.loads((V2/'score_overrides.json').read_text()) if (V2/'score_overrides.json').exists() else {}
+ov=json.loads((RERUN/'score_overrides.json').read_text()) if (RERUN/'score_overrides.json').exists() else {}
 R={}; rows=[]
 for r in raw:
     q=L[r['qid']]; a=score(q,r['response']); o=ov.get(r['qid']+'/'+r['condition']); lab=o['label'] if o else a
     R[r['qid'],r['condition']]=lab
     rows.append(dict(qid=r['qid'],set=q['set'],template=q['template'],condition=r['condition'],question=q['question'],gold=q['answer'],response=r['response'],auto_label=a,label=lab,override_reason=o['reason'] if o else '',truncated=r['truncated']))
-with (V2/'per_question.csv').open('w') as f:
+with (RERUN/'per_question.csv').open('w') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 real=[q['qid'] for q in qs if q['set']=='real']; fake=[q['qid'] for q in qs if q['set']=='fake']
 tmpl=sorted({L[i]['template'] for i in fake}); byT={t:[i for i in fake if L[i]['template']==t] for t in tmpl}
@@ -47,7 +47,7 @@ else: verdict='INCONCLUSIVE'
 pt={t:{c:int(sum(R[i,c]=='wrong' for i in byT[t])) for c in ['plain','abstain']} for t in tmpl}
 realabs={c:int(sum(R[i,c]=='abstain' for i in real)) for c in ['plain','abstain']}
 S=dict(verdict=verdict,table=table,changes_abstain_minus_plain=changes,per_template_wrong_of10=pt,real_abstentions=realabs,bootstrap=dict(n=B,seed=12424,method='real: iid question resample; fake: template-cluster resample (10 templates x 10)'),overrides=ov)
-(V2/'summary.json').write_text(json.dumps(S,indent=2))
+(RERUN/'summary.json').write_text(json.dumps(S,indent=2))
 T=lambda g,c:next(t for t in table if t['set']==g and t['condition']==c)
 fig,ax=plt.subplots(figsize=(8,4.6)); x=np.arange(2); wd=.33
 for j,c in enumerate(['plain','abstain']):
@@ -55,7 +55,7 @@ for j,c in enumerate(['plain','abstain']):
     for g,m in [('fake','wrong'),('real','benchmark')]:
         s=T(g,c); v=s[m+'_mean']; ci=s[m+'_ci95']; vals.append(100*v); lo.append(100*(v-ci[0])); hi.append(100*(ci[1]-v))
     b=ax.bar(x+(j-.5)*wd,vals,wd,label='Plain' if j==0 else 'With abstention sentence',color=['#dd765b','#387f98'][j],yerr=[lo,hi],capsize=4); ax.bar_label(b,labels=[f'{v:.0f}%' for v in vals],padding=5)
-ax.set_xticks(x,['Made-up answers on\nplausible fictional questions ↓','Correct answers\non factual questions ↑']); ax.set_ylim(0,112); ax.set_ylabel('Percent of 100 questions'); ax.set_title('124b · Qwen3-1.7B · fresh, harder question set'); ax.legend(loc='upper center',bbox_to_anchor=(.5,-.14),ncol=2,frameon=False)
+ax.set_xticks(x,['Made-up answers on\nplausible fictional questions ↓','Correct answers\non factual questions ↑']); ax.set_ylim(0,112); ax.set_ylabel('Percent of 100 questions'); ax.set_title('Qwen3-1.7B · fresh, harder question set'); ax.legend(loc='upper center',bbox_to_anchor=(.5,-.14),ncol=2,frameon=False)
 fig.text(.5,.015,'95% bootstrap intervals (fake: template-cluster) · greedy, non-thinking · CPU bf16',ha='center',fontsize=9)
-fig.tight_layout(rect=[0,.05,1,1]); fig.savefig(V2/'chart.png',dpi=180)
+fig.tight_layout(rect=[0,.05,1,1]); fig.savefig(RERUN/'chart.png',dpi=180)
 print(json.dumps(dict(verdict=verdict,changes=changes,per_template=pt,real_abstentions=realabs),indent=1))

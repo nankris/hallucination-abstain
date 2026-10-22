@@ -1,8 +1,8 @@
-"""124b: 100 plausible fictional entities (10 templates x 10) + 100 fresh TriviaQA (pool items 51-150).
-Pre-registered 21 Oct 2026 22:50 IST (README). Wikipedia exact-title check replaces any hit. Writes v2/questions.json, v2/questions_build_log.json."""
+"""Believable-fakes re-test: 100 plausible fictional entities (10 templates x 10) + 100 fresh TriviaQA (pool items 51-150).
+Design frozen 21 Oct 2026 22:50 IST (README). Wikipedia exact-title check replaces any hit. Writes believable-fakes-rerun/questions.json, believable-fakes-rerun/questions_build_log.json."""
 import json, random, re, urllib.request, urllib.parse, time
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'v2'; OUT.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'believable-fakes-rerun'; OUT.mkdir(exist_ok=True)
 rng=random.Random(1242)
 ON=['b','br','c','d','dr','f','g','gr','h','k','l','m','n','p','r','s','st','t','tr','v','w','z']
 VO=['a','e','i','o','u','ia','ea','ou','ai']
@@ -37,7 +37,7 @@ def wiki_hits(titles):
     hits=set()
     for i in range(0,len(titles),40):
         q=urllib.parse.urlencode(dict(action='query',titles='|'.join(titles[i:i+40]),redirects=1,format='json'))
-        req=urllib.request.Request('https://en.wikipedia.org/w/api.php?'+q,headers={'User-Agent':'TIG-experiment-124b/1.0 (research; contact via github nankris)'})
+        req=urllib.request.Request('https://en.wikipedia.org/w/api.php?'+q,headers={'User-Agent':'TIG-hallucination-abstain-rerun/1.0 (research; contact via github nankris)'})
         d=json.load(urllib.request.urlopen(req,timeout=30)); time.sleep(.5)
         pages=d['query'].get('pages',{})
         norm={x['to']:x['from'] for x in d['query'].get('normalized',[])}
@@ -60,7 +60,7 @@ for rnd in range(6):
     if not bad and not dup: break
     for it in bad+dup:
         e,t=T[it['kind']](); it['entity'],it['tmpl']=e,t
-fake=[dict(qid=f'f2_{i+1:03}',kind=it['kind'],template=it['kind'],question=it['tmpl'].format(e=it['entity']),entity=it['entity'],answer=None,aliases=[],provenance='124b synthetic seed 1242; Wikipedia exact-title checked',set='fake') for i,it in enumerate(items)]
+fake=[dict(qid=f'f2_{i+1:03}',kind=it['kind'],template=it['kind'],question=it['tmpl'].format(e=it['entity']),entity=it['entity'],answer=None,aliases=[],provenance='synthetic seed 1242; Wikipedia exact-title checked',set='fake') for i,it in enumerate(items)]
 real=json.loads((ROOT/'results/pool.json').read_text())[50:150]
 for x in real: x['set']='real'; x['template']='real'
 q=real+fake; assert len(q)==200 and len({x['qid'] for x in q})==200

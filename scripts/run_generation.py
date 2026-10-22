@@ -1,9 +1,9 @@
-"""Run on Colab via colab exec -s c124 -f scripts/run_generation.py.
-Upload questions to /content/c124/questions.json first. Flush every response.
+"""Run on Colab via colab exec -s abstain -f scripts/run_generation.py.
+Upload questions to /content/abstain/questions.json first. Flush every response.
 """
 import os, json, time, subprocess, sys
 from pathlib import Path
-root=Path('/content/c124'); root.mkdir(exist_ok=True)
+root=Path('/content/abstain'); root.mkdir(exist_ok=True)
 subprocess.check_call([sys.executable,'-m','pip','install','-q','transformers==4.57.1','accelerate','sentencepiece'])
 import torch, transformers
 from transformers import AutoTokenizer, AutoModelForCausalLM

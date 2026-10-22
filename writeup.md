@@ -39,4 +39,4 @@ Audit: all 200 labels were reviewed against their question, response and gold al
 
 Uncertainty caution: 0/50 observed fake hallucinations is not evidence of a zero population rate; its nonparametric bootstrap is degenerate at zero. The fake questions reuse nine templates, so the reported question-bootstrap intervals do not capture shared-template uncertainty.
 
-Compute: NVIDIA L4, session c124 stopped; reported balance decrease 0.03 CU. Billing may lag; see results/compute.json for timing and estimate.
+Compute: NVIDIA L4, session abstain stopped; reported balance decrease 0.03 CU. Billing may lag; see results/compute.json for timing and estimate.
