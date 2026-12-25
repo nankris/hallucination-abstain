@@ -1,0 +1,8 @@
+# CPU PyTorch wheel: use https://download.pytorch.org/whl/cpu as appropriate.
+torch==2.14.1+cpu
+transformers==5.20.2
+huggingface-hub==2.2.0
+numpy==2.5.4
+matplotlib==3.11.2
+tokenizers==0.23.3
+safetensors==0.8.0

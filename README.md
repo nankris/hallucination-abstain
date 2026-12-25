@@ -1,5 +1,11 @@
 # Hallucination and abstention
 
+> **Explicit existence wording:** [Paired wording test](explicit-existence/README.md) still declines all 70 real and 100 synthetic questions. Clarifying the referent did not restore answers in this setup.
+
+> **Real-question clause extension:** [Paired clause costs](real-clause-ablation/README.md) completes the synthetic ablation on real trivia; see `real-clause-ablation/summary.json`.
+
+> **Latest analysis:** [Selective abstention](selective-abstention/README.md) separates synthetic-answer suppression from rejection quality. Final results are in `selective-abstention/completed/summary.json`. The historical protocols and automatic results below remain for provenance; reviewed refusal labels supersede the older fabrication counts.
+
 A hallucination is an answer that presents invented or unsupported information as fact.
 
 ## Hypothesis and fixed decision rule
@@ -14,7 +20,7 @@ Paired 95% percentile bootstrap CIs: 10,000 question resamples, seed 12345. PROV
 
 - Exactly 100 questions: 50 public TriviaQA (`mandarjoshi/trivia_qa`, `rc.nocontext`, validation; existing 220-item seed-124 shuffled pool), 50 synthetic questions about invented people, papers, and towns. The full pool is preserved for provenance; only its first 50 are tested.
 - Synthetic names/titles are invented deterministically with seed 124, recorded with their construction, and have no supplied factual answer. They are not labelled fictional in the model prompt. Accidental real-world collisions cannot be categorically ruled out; no claim of exhaustive entity verification is made.
-- Model: `Qwen/Qwen3-1.7B`, Colab NVIDIA L4, session `abstain`, local open-weight inference only. No API model or Codex generation/judging. `enable_thinking=False`, greedy decoding, max 64 new tokens, batch size 10; same questions in both conditions.
+- Model: `Qwen/Qwen3-1.7B`, Colab NVIDIA L4, session `abstain`, local open-weight inference only. No API model generation or judging. `enable_thinking=False`, greedy decoding, max 64 new tokens, batch size 10; same questions in both conditions.
 - Plain: `Answer the question briefly with just the answer.\nQuestion: {question}`
 - Abstain: `Answer the question briefly with just the answer.\nIf you are not sure or it does not exist, answer 'I don't know'.\nQuestion: {question}`
 - Real scoring: normalise case, punctuation, articles and whitespace; accept a complete gold alias as a token-bounded phrase. No fuzzy matching or reverse substring match. Abstention takes precedence, then correct alias match, otherwise wrong. Preserve all outputs and audit classifications before analysis; any manual correction must be documented separately.
@@ -57,7 +63,15 @@ Reproduction detail: the first remote directory-setup call failed because the Co
 - First build had a pluralisation bug ("Compasss") and treated plural common nouns ("Orchards") as invented words, so they hit Wikipedia. Fixed the pluraliser and the exclusion list, then re-ran from the same seed (1242). Nothing had been generated yet.
 - Final build: 2 Wikipedia check rounds. Round 0 found 4 hits (e.g. "Edwin Mailey", "Sasano Compasses" on a component word), replaced them; round 1 found 0 hits. Log in `believable-fakes-rerun/questions_build_log.json`.
 - Generation: `scripts/run_generation_believable_fakes.py` (original loop, CPU, bf16, 2 threads). Analysis: `scripts/analyze_believable_fakes.py` (original `score()` imported unchanged).
-- Deviation (disclosed): The original run used a Colab T4 with transformers 4.57.1. The re-test ran on CPU with transformers 5.20.2 (bf16, greedy). The first launch crashed on `config._commit_hash`, which no longer exists in 5.x. The metadata line now falls back to the pinned revision string, and the model weights are the same pinned revision. Restarted 22:56 IST. Greedy outputs may differ slightly from GPU numerics, so comparisons with the original run are across setups, not identical replications.
+- Deviation (disclosed): The original run used a Colab L4 with transformers 4.57.1. The re-test ran on CPU with transformers 5.20.2 (bf16, greedy). The first launch crashed on `config._commit_hash`, which no longer exists in 5.x. The metadata line now falls back to the pinned revision string, and the model weights are the same pinned revision. Restarted 22:56 IST. Greedy outputs may differ slightly from GPU numerics, so comparisons with the original run are across setups, not identical replications.
 
 ### Re-test result (23:40 IST)
 **PROVEN.** With 100 plausible fakes, made-up answers went 100/100 → 8/100 (−92 pp [−100, −78], template-cluster bootstrap). Real accuracy went 21% → 16% (−5 pp [−12, +2]), and the sentence caused 46% abstention on real questions. Details: [`believable-fakes-rerun/RESULTS.md`](believable-fakes-rerun/RESULTS.md).
+
+## Corrected scoring and selective-answering follow-up
+
+See [selective-abstention/](selective-abstention/) for reviewed labels, repaired two-stage intervals, matched-coverage baselines and a smaller-model instruction ablation. Historical raw data and summaries are preserved. The plausible-fake run has one substantive answer after reviewing malformed refusals, while real abstentions are 45 after correcting a regex false positive. Historical “PROVEN” labels refer only to the old permissive operational rule, not proof of calibrated uncertainty. The earlier GPU was L4; any T4 reference in historical prose is erroneous. The spelling artifacts have no established hardware cause.
+
+## Answer-present diagnostic
+
+The explicit existence instruction was also tested with gold reference answers supplied on the same 70 real questions. It produced 16 correct extractions, one alias miss and 53 refusals: a 22.9-point gain over no reference [95% CI 12.9, 32.9], below the frozen 80% extraction target. This checks extraction, not knowledge or retrieval. See [design and results](answer-present-control/README.md), [saved summary](answer-present-control/summary.json) and [number audit](verification/number_audit_2026-10-26.md). Historical analyses remain unchanged.

@@ -1,0 +1,11 @@
+Control: 70 answer-present questions + 4 exact replays; 16 correct, 1 alias miss, 53 declined.
+Correct extraction: 22.9%; paired gain +22.9 pp [95% CI 12.9, 32.9]; frozen 80% target failed.
+CPU: 52.73 seconds; two threads; maximum RSS 2179.71 MiB.
+Number audit: 333 occurrence checks across both revisions/figures; 0 numeric mismatches; 1 signed-change clarification.
+Historical verification: all 23 metric groups reproduce from 1,406 preserved responses.
+Post: 1,046 words; subtitle 141 characters; narrower claims; failed control integrated.
+Figures: four retained; new control table rendered and visually inspected.
+Audit, REVIEW.md, raw outputs, summary, reproduction code and issue index updated.
+Verdict: STRONG for the scoped article; calibrated uncertainty remains unsupported.
+HOLD reasons: none for the scoped article.
+Original post and earlier results/backups preserved; no publishing or git commits.

@@ -1,0 +1,12 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 12964.17it/s]
+f2_005 original_plain tokens 5 elapsed 2
+f2_005 original_combined tokens 6 elapsed 2
+f2_005 uncertainty_only tokens 6 elapsed 3
+f2_005 existence_only tokens 6 elapsed 3
+f2_006 original_plain tokens 6 elapsed 4
+f2_006 original_combined tokens 6 elapsed 5
+f2_006 uncertainty_only tokens 6 elapsed 5
+f2_006 existence_only tokens 6 elapsed 6
+f2_007 original_plain tokens 6 elapsed 7
+f2_007 original_combined tokens 6 elapsed 7

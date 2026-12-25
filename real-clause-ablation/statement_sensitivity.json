@@ -1,0 +1,31 @@
+{
+  "scope": "Retrospective sensitivity for two clear statement-level defects in uncertainty-only; not a comprehensive gold-answer audit. Primary alias scores unchanged.",
+  "changes": [
+    {
+      "qid": "real161",
+      "condition": "uncertainty_only",
+      "response": "Guru Nanak was founded by Sikhism.",
+      "before": "correct",
+      "after": "wrong",
+      "reason": "Contains the gold religion but reverses who founded whom."
+    },
+    {
+      "qid": "real200",
+      "condition": "uncertainty_only",
+      "response": "The R stands for \"Rapid Eye Contact\" and describes the stage of sleep during which dreams occur.",
+      "before": "correct",
+      "after": "wrong",
+      "reason": "Contains the gold word Rapid but asserts a faulty expansion."
+    }
+  ],
+  "uncertainty_only": {
+    "correct": 4,
+    "wrong": 10,
+    "abstain": 56
+  },
+  "combined": {
+    "correct": 2,
+    "wrong": 1,
+    "abstain": 67
+  }
+}

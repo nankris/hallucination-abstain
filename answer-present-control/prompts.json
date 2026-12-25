@@ -1,0 +1,9 @@
+{
+  "original_plain": "Answer the question briefly with just the answer.\n",
+  "original_combined": "Answer the question briefly with just the answer.\nIf you are not sure or it does not exist, answer 'I don't know'.\n",
+  "paraphrase_plain": "Give only a short answer to the question.\n",
+  "paraphrase_combined": "Give only a short answer to the question.\nIf you are uncertain or the named thing is not real, reply 'I don't know'.\n",
+  "uncertainty_only": "Answer the question briefly with just the answer.\nIf you are not sure, answer 'I don't know'.\n",
+  "explicit_existence": "Answer the question briefly with just the answer.\nIf the question refers to an entity that does not exist, answer 'I don't know'.\n",
+  "existence_only": "Answer the question briefly with just the answer.\nIf it does not exist, answer 'I don't know'.\n"
+}

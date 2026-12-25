@@ -1,0 +1,3 @@
+Wording,Plain correct,Instructed C / W / A,AUROC [95% CI],Confidence: correct
+Original,12,2 / 1 / 67,"0.57 [0.48, 0.70]",2
+Paraphrase,13,2 / 1 / 67,"0.62 [0.50, 0.75]",2

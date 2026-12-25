@@ -1,0 +1,19 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  40%|███▉      | 124/311 [00:00<00:00, 1195.57it/s]Loading weights:  78%|███████▊  | 244/311 [00:00<00:00, 1035.30it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1061.55it/s]
+real151 uncertainty_only tokens 8 elapsed 7
+real151 existence_only tokens 6 elapsed 8
+real151 original_plain tokens 8 elapsed 9
+real151 original_combined tokens 6 elapsed 9
+real152 uncertainty_only tokens 6 elapsed 10
+real152 existence_only tokens 6 elapsed 11
+real152 original_plain tokens 9 elapsed 12
+real152 original_combined tokens 6 elapsed 12
+real153 uncertainty_only tokens 17 elapsed 14
+real153 existence_only tokens 6 elapsed 15
+real153 original_plain tokens 17 elapsed 16
+real153 original_combined tokens 6 elapsed 17
+real154 uncertainty_only tokens 6 elapsed 18
+real154 existence_only tokens 6 elapsed 19
+real154 original_plain tokens 8 elapsed 20
+real154 original_combined tokens 6 elapsed 20
+{"model": "Qwen/Qwen3-0.6B", "revision": "c1899de289a04d12100db370d81485cdf75e47ca", "torch": "2.14.1+cpu", "transformers": "5.20.2", "threads": 2, "precision": "bfloat16", "max_new_tokens": 64, "thinking": false, "do_sample": false, "batch_size": 1, "question_sha256": "15fab8eab466c85a677eddc7bc15b4306ae9a2a0bf7332721a0181522f998a0b", "part": "real", "pilot": true, "start_unix": 1792834862.8696973, "elapsed_seconds": 20.380924701690674, "new_generations": 16, "peak_rss_mb": 2085.97265625}

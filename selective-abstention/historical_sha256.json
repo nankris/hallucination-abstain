@@ -1,0 +1,22 @@
+{
+  "results/scoring_audit.csv": "1a161fc17cb37d5e3d2bbc0c603b2639b66afa09910399fa39af3d71c1ea5120",
+  "results/metadata.json": "2dac908d73a4425caa634fb473a6683219fffd3ab5b6cec725c6bc93d49d47c0",
+  "results/compute.json": "b449f077a8b23b296c9525508bcbf6179ad5ae2bc8a86d9bb0ae0ad9568c3bf9",
+  "results/questions.json": "877f08bba100d52625df4d20152957ac015a7b9863ed2773a892835d37b1036a",
+  "results/raw_generations.jsonl": "51abd3bae569d82c6fec91d84cb3d03307c467fc8aff9e0803929e274319a7d6",
+  "results/per_question.csv": "f243ec71d8ee3bd62ac59c6dc0cae411dc8f7d93382dc488a39dd9ed52583aab",
+  "results/summary.json": "fd3f8c50a90483f7c1dd6bee398b14ffce1b443cc76696c9c4150a55de35af96",
+  "results/data_sha256.json": "1ca2f76e8d9060c654563c33d7c58293982ae691efdaba62fb1dc19efe453851",
+  "results/pool.json": "6c38ea3c798fefd6004d217e55fcc3c17db564c2d0977901ae9bfe81d305c509",
+  "results/score_overrides.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "results/generation.log": "376797549f96fbbd85e80c2ad8ec382a7169b07203624b22e772ccf764bf2be6",
+  "believable-fakes-rerun/metadata.json": "29c16057bf2d2c75bf53f7bbcc3736bbebb7f9ff6cea3bf09fa2ee3bb20c149e",
+  "believable-fakes-rerun/questions_build_log.json": "5b463ed1f26441002e73b86ed2fdfbf220f0c2d3d2484ea8e72f9a9042cc6246",
+  "believable-fakes-rerun/questions.json": "f1c67b5615153f1b53ab75c14ff2020220b624c10e9eab953d3d043719aff964",
+  "believable-fakes-rerun/raw_generations.jsonl": "9d96f22ec5ff6e1c4a72717848faedb3eb8069ffde41bded826308cbed8a5fdc",
+  "believable-fakes-rerun/per_question.csv": "88f553881d9529afe2b44907b65db0934b5403c6b2a2ff82b8985aba6a4c46c8",
+  "believable-fakes-rerun/summary.json": "f2647204e4f70b5ce53f618b7f973190f064ca2af08053e9ce19f66b069e36e1",
+  "believable-fakes-rerun/chart.png": "a9edaec3e1d1aff1e011bba0fce66353e7e059755df9e3d6cf6d75d3f2a2808d",
+  "believable-fakes-rerun/RESULTS.md": "35c11b6196c99537526a6401d3f38b0d0fd958a202c62dbecea1bd0be6fc8432",
+  "believable-fakes-rerun/generation.log": "6db197d723925696c4b6bc63a5663457529236a818656e214bbc0a2d09cf3386"
+}

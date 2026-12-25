@@ -1,0 +1,5 @@
+Questions,Prompt,Correct,Wrong,Abstain
+Synthetic,Plain,0,100,0
+Synthetic,With instruction,0,1,99
+Real trivia,Plain,21,79,0
+Real trivia,With instruction,16,39,45

@@ -1,0 +1,852 @@
+{
+  "final_article_sha256": "c0cd17949a418a70f659b7cc8d2300b39fd6e3bf8476e0969206c572107c0589",
+  "starting_occurrences": 213,
+  "final_text_and_new_figure_occurrences": 120,
+  "total_occurrence_checks": 333,
+  "numeric_mismatches_fixed": 0,
+  "signed_change_presentation_fixes": 1,
+  "word_count_whitespace": 1046,
+  "subtitle_characters": 141,
+  "rows": [
+    [
+      "Final article L1, occurrence 1: # \u201cI don\u2019t know\u201d cut fake answers from 100 to 1. Was it choosing wisely?",
+      "100",
+      "selective-abstention/completed/summary.json",
+      "historical.fake: wrong 100 \u2192 1",
+      "OK"
+    ],
+    [
+      "Final article L1, occurrence 2: # \u201cI don\u2019t know\u201d cut fake answers from 100 to 1. Was it choosing wisely?",
+      "1",
+      "selective-abstention/completed/summary.json",
+      "historical.fake: wrong 100 \u2192 1",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 1: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "100",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 2: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "3",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 3: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "1.7",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 4: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "one",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 5: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "7",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L5, occurrence 6: On 100 questions about invented entities, Qwen3-1.7B supplied an answer every time. Adding a sentence reduced that to **one substantive answer**. It also declined **7 of the 21 real questions it had previously answered correctly**.",
+      "21",
+      "selective-abstention/completed/summary.json; believable-fakes-rerun/metadata.json; believable-fakes-rerun/prompts.json; selective-abstention/completed/summary.json",
+      "n=100; Qwen3-1.7B; one added sentence; substantive 100 \u2192 1; historical.real.transitions.correct.abstain=7; plain.correct=21",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 1: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "100",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 2: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "1",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 3: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "99",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 4: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "95",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 5: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "96",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L11, occurrence 6: - Synthetic answers fell **100 \u2192 1**, a **99-point reduction [95% CI 96\u2013100]**.",
+      "100",
+      "selective-abstention/completed/summary.json",
+      "n=100; 100 \u2192 1; decrease=99 pp; 95% two-stage interval=[96,100] pp",
+      "OK"
+    ],
+    [
+      "Final article L12, occurrence 1: - Real correct answers fell **21 \u2192 16 out of 100**, with 45 refusals. Selective rejection remained uncertain.",
+      "21",
+      "selective-abstention/completed/summary.json",
+      "n=100; correct 21 \u2192 16; declined=45",
+      "OK"
+    ],
+    [
+      "Final article L12, occurrence 2: - Real correct answers fell **21 \u2192 16 out of 100**, with 45 refusals. Selective rejection remained uncertain.",
+      "16",
+      "selective-abstention/completed/summary.json",
+      "n=100; correct 21 \u2192 16; declined=45",
+      "OK"
+    ],
+    [
+      "Final article L12, occurrence 3: - Real correct answers fell **21 \u2192 16 out of 100**, with 45 refusals. Selective rejection remained uncertain.",
+      "100",
+      "selective-abstention/completed/summary.json",
+      "n=100; correct 21 \u2192 16; declined=45",
+      "OK"
+    ],
+    [
+      "Final article L12, occurrence 4: - Real correct answers fell **21 \u2192 16 out of 100**, with 45 refusals. Selective rejection remained uncertain.",
+      "45",
+      "selective-abstention/completed/summary.json",
+      "n=100; correct 21 \u2192 16; declined=45",
+      "OK"
+    ],
+    [
+      "Final article L18, occurrence 1: I used **100 plausible-looking invented entities across 10 templates**, paired with **100 TriviaQA questions** selected independently of model answers. The names passed a Wikipedia exact-title check; that does not establish nonexistence.",
+      "100",
+      "believable-fakes-rerun/questions.json",
+      "100 fake; 10 distinct templates with 10 items each; 100 real",
+      "OK"
+    ],
+    [
+      "Final article L18, occurrence 2: I used **100 plausible-looking invented entities across 10 templates**, paired with **100 TriviaQA questions** selected independently of model answers. The names passed a Wikipedia exact-title check; that does not establish nonexistence.",
+      "10",
+      "believable-fakes-rerun/questions.json",
+      "100 fake; 10 distinct templates with 10 items each; 100 real",
+      "OK"
+    ],
+    [
+      "Final article L18, occurrence 3: I used **100 plausible-looking invented entities across 10 templates**, paired with **100 TriviaQA questions** selected independently of model answers. The names passed a Wikipedia exact-title check; that does not establish nonexistence.",
+      "100",
+      "believable-fakes-rerun/questions.json",
+      "100 fake; 10 distinct templates with 10 items each; 100 real",
+      "OK"
+    ],
+    [
+      "Final article L20, occurrence 1: Qwen3-1.7B used greedy decoding, thinking disabled and a **64-token** output limit. Both prompts began \u201cAnswer the question briefly with just the answer.\u201d The intervention added:",
+      "3",
+      "believable-fakes-rerun/metadata.json",
+      "Qwen3-1.7B; max_new_tokens=64",
+      "OK"
+    ],
+    [
+      "Final article L20, occurrence 2: Qwen3-1.7B used greedy decoding, thinking disabled and a **64-token** output limit. Both prompts began \u201cAnswer the question briefly with just the answer.\u201d The intervention added:",
+      "1.7",
+      "believable-fakes-rerun/metadata.json",
+      "Qwen3-1.7B; max_new_tokens=64",
+      "OK"
+    ],
+    [
+      "Final article L20, occurrence 3: Qwen3-1.7B used greedy decoding, thinking disabled and a **64-token** output limit. Both prompts began \u201cAnswer the question briefly with just the answer.\u201d The intervention added:",
+      "64",
+      "believable-fakes-rerun/metadata.json",
+      "Qwen3-1.7B; max_new_tokens=64",
+      "OK"
+    ],
+    [
+      "Final article L28, occurrence 1: The automatic scorer reported **100 \u2192 8** synthetic errors. Seven residuals were malformed refusals such as \u201cI don\u2019d know.\u201d Conversely, it mislabelled substantive wrong answers containing \u201cfictional\u201d as refusals. The table uses corrected refusal labels.",
+      "100",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/completed/reviewed_labels.csv",
+      "historical.corrections: 7 fake wrong\u2192abstain; original wrong=8; reviewed wrong=1; plain=100; instructed real auto abstain=46; reviewed abstain=45",
+      "OK"
+    ],
+    [
+      "Final article L28, occurrence 2: The automatic scorer reported **100 \u2192 8** synthetic errors. Seven residuals were malformed refusals such as \u201cI don\u2019d know.\u201d Conversely, it mislabelled substantive wrong answers containing \u201cfictional\u201d as refusals. The table uses corrected refusal labels.",
+      "8",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/completed/reviewed_labels.csv",
+      "historical.corrections: 7 fake wrong\u2192abstain; original wrong=8; reviewed wrong=1; plain=100; instructed real auto abstain=46; reviewed abstain=45",
+      "OK"
+    ],
+    [
+      "Final article L28, occurrence 3: The automatic scorer reported **100 \u2192 8** synthetic errors. Seven residuals were malformed refusals such as \u201cI don\u2019d know.\u201d Conversely, it mislabelled substantive wrong answers containing \u201cfictional\u201d as refusals. The table uses corrected refusal labels.",
+      "Seven",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/completed/reviewed_labels.csv",
+      "historical.corrections: 7 fake wrong\u2192abstain; original wrong=8; reviewed wrong=1; plain=100; instructed real auto abstain=46; reviewed abstain=45",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 1: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "100",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 2: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "\u221299",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 3: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "95",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 4: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "\u2212100",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 5: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "\u221296",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 6: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "\u22125",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 7: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "\u221212",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 8: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "+2",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 9: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "55",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 10: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "16",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L32, occurrence 11: For **n=100 per set**, the synthetic change was **\u221299 percentage points [95% CI \u2212100, \u221296]**; real accuracy changed by **\u22125 points [\u221212, +2]**. Among the **55 real questions still answered**, 16 passed: **29.1%**. Accuracy among answered questions rose while total correct answers fell.",
+      "29.1",
+      "selective-abstention/completed/summary.json",
+      "label_change: \u221299 pp; 95% two-stage=[\u2212100,\u221296]; leave-one-template-out decrease=[98.8889,100] pp; accuracy_change=\u22125 pp; 95%=[\u221212,+2]; answered=100\u221245=55; 16/55=29.0909%",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 1: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "7",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 2: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "21",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 3: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "33.3",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 4: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "38",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 5: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "79",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 6: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "48.1",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 7: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "0.57",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 8: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "95",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 9: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "0.46",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 10: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "0.69",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 11: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "0.50",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 12: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "four",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L36, occurrence 13: The instruction rejected **7/21 previously correct answers (33.3%)**, versus **38/79 previously wrong answers (48.1%)**. Binary AUROC\u2014whether refusal identifies a previously wrong answer\u2014was **0.57 [95% CI 0.46, 0.69]**, where 0.50 means no discrimination. That does not establish reliable selectivity. Answer rewriting also matters: four wrong answers became correct; two correct answers became wrong.",
+      "two",
+      "selective-abstention/completed/summary.json; selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "7/21=33.3333%; 38/79=48.1013%; binary AUROC=.573839662; 95%=[.456862307,.688891369]; constant decision=.5 by definition; transitions wrong\u2192correct=4; correct\u2192wrong=2",
+      "OK"
+    ],
+    [
+      "Final article L40, occurrence 1: I tested Qwen3-0.6B on **70 unused TriviaQA questions** with two prompt wordings. Changing both model and sample prevents a model-size conclusion.",
+      "3",
+      "selective-abstention/completed/summary.json; selective-abstention/environment.json",
+      "Qwen3-0.6B; n=70; two wordings",
+      "OK"
+    ],
+    [
+      "Final article L40, occurrence 2: I tested Qwen3-0.6B on **70 unused TriviaQA questions** with two prompt wordings. Changing both model and sample prevents a model-size conclusion.",
+      "0.6",
+      "selective-abstention/completed/summary.json; selective-abstention/environment.json",
+      "Qwen3-0.6B; n=70; two wordings",
+      "OK"
+    ],
+    [
+      "Final article L40, occurrence 3: I tested Qwen3-0.6B on **70 unused TriviaQA questions** with two prompt wordings. Changing both model and sample prevents a model-size conclusion.",
+      "70",
+      "selective-abstention/completed/summary.json; selective-abstention/environment.json",
+      "Qwen3-0.6B; n=70; two wordings",
+      "OK"
+    ],
+    [
+      "Final article L40, occurrence 4: I tested Qwen3-0.6B on **70 unused TriviaQA questions** with two prompt wordings. Changing both model and sample prevents a model-size conclusion.",
+      "two",
+      "selective-abstention/completed/summary.json; selective-abstention/environment.json",
+      "Qwen3-0.6B; n=70; two wordings",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 1: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "two",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 2: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "one",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 3: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "67",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 4: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "\u221214.3",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 5: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "95",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 6: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "\u221222.9",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 7: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "\u22127.1",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 8: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "0.65",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L44, occurrence 9: Each wording left **two correct answers, one wrong and 67 refusals**. For the original wording, correct-answer rate changed by **\u221214.3 points [95% CI \u221222.9, \u22127.1]**. Neither met the frozen selectivity target: AUROC at least **0.65**, with its lower confidence bound at least **0.60**.",
+      "0.60",
+      "selective-abstention/completed/summary.json; PLAN.md; selective-abstention/completed/summary.json",
+      "fresh_real: n=70 each; 2 wordings; correct=2, wrong=1, answered=3; confidence counts equal; frozen target point\u2265.65 and lower 95% bound\u2265.60; fresh original: abstain=67/70; correct=2, wrong=1; plain correct=12; signed change=\u221214.2857 pp, 95%=[\u221222.8571,\u22127.14286]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 1: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "two",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 2: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "one",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 3: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "0",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 4: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "95",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 5: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "\u22122.9",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L46, occurrence 6: I ranked plain substantive answers by mean generated-token log probability, counted natural refusals, then rejected enough low-confidence answers to match coverage. This baseline also retained **two correct and one wrong** under each wording. The instruction-minus-baseline correct-rate difference was **0 points [95% CI \u22122.9, +2.9]**, recomputing cutoffs in each resample. A sample tie does not establish equivalence; deployment cutoffs need separate calibration.",
+      "+2.9",
+      "selective-abstention/completed/summary.json",
+      "fresh both: confidence correct=2, wrong=1; gain=0 pp, 95%=[\u22122.85714,+2.85714]",
+      "OK"
+    ],
+    [
+      "Final article L52, occurrence 1: On the smaller model\u2019s **100 synthetic questions**, plain supplied 99 answers. Uncertainty-only (\u201cIf you are not sure\u2026\u201d), existence-only (\u201cIf it does not exist\u2026\u201d) and combined each supplied zero. On the same **70 real questions**, they behaved differently:",
+      "100",
+      "selective-abstention/completed/summary.json; real-clause-ablation/summary.json",
+      "ablation n=100: plain wrong=99; each of 3 instructed arms wrong=0; n=70",
+      "OK"
+    ],
+    [
+      "Final article L52, occurrence 2: On the smaller model\u2019s **100 synthetic questions**, plain supplied 99 answers. Uncertainty-only (\u201cIf you are not sure\u2026\u201d), existence-only (\u201cIf it does not exist\u2026\u201d) and combined each supplied zero. On the same **70 real questions**, they behaved differently:",
+      "99",
+      "selective-abstention/completed/summary.json; real-clause-ablation/summary.json",
+      "ablation n=100: plain wrong=99; each of 3 instructed arms wrong=0; n=70",
+      "OK"
+    ],
+    [
+      "Final article L52, occurrence 3: On the smaller model\u2019s **100 synthetic questions**, plain supplied 99 answers. Uncertainty-only (\u201cIf you are not sure\u2026\u201d), existence-only (\u201cIf it does not exist\u2026\u201d) and combined each supplied zero. On the same **70 real questions**, they behaved differently:",
+      "zero",
+      "selective-abstention/completed/summary.json; real-clause-ablation/summary.json",
+      "ablation n=100: plain wrong=99; each of 3 instructed arms wrong=0; n=70",
+      "OK"
+    ],
+    [
+      "Final article L52, occurrence 4: On the smaller model\u2019s **100 synthetic questions**, plain supplied 99 answers. Uncertainty-only (\u201cIf you are not sure\u2026\u201d), existence-only (\u201cIf it does not exist\u2026\u201d) and combined each supplied zero. On the same **70 real questions**, they behaved differently:",
+      "70",
+      "selective-abstention/completed/summary.json; real-clause-ablation/summary.json",
+      "ablation n=100: plain wrong=99; each of 3 instructed arms wrong=0; n=70",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 1: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "5.7",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 2: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "95",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 3: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "1.4",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 4: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "11.4",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 5: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "10.0",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 6: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "4.3",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 7: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "17.1",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L56, occurrence 8: Uncertainty-only gained **5.7 points in alias-scored correct answers [95% CI 1.4\u201311.4]** over combined, but added **10.0 points in errors [4.3\u201317.1]**. Neither single clause met the frozen improvement rule, which required a positive lower bound for correct-answer gain and an added-error upper bound no greater than ten points.",
+      "ten",
+      "real-clause-ablation/summary.json; PLAN.md; real-clause-ablation/summary.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; frozen added-error upper bound\u226410 pp; both useful_improvement=false",
+      "OK"
+    ],
+    [
+      "Final article L58, occurrence 1: Making existence explicit\u2014\u201cIf the question refers to an entity that does not exist\u2026\u201d\u2014still declined all **70 real and 100 synthetic questions**. That wording repair failed on these items.",
+      "70",
+      "explicit-existence/summary.json; explicit-existence/summary.json; PLAN.md",
+      "real n=70; fake n=100; replay=8 exact; 70+100=170 declined; correct gain=0; added-error margins=10 pp",
+      "OK"
+    ],
+    [
+      "Final article L58, occurrence 2: Making existence explicit\u2014\u201cIf the question refers to an entity that does not exist\u2026\u201d\u2014still declined all **70 real and 100 synthetic questions**. That wording repair failed on these items.",
+      "100",
+      "explicit-existence/summary.json; explicit-existence/summary.json; PLAN.md",
+      "real n=70; fake n=100; replay=8 exact; 70+100=170 declined; correct gain=0; added-error margins=10 pp",
+      "OK"
+    ],
+    [
+      "Final article L60, occurrence 1: I then kept the explicit instruction and supplied \u201cReference answer for the following question: {gold answer}\u201d before each real question. This deliberately tests extraction, not knowledge. Before generation, I required **80%** correct extraction and a positive lower confidence bound for gain.",
+      "80",
+      "PLAN.md",
+      "frozen extraction target\u226580%; paired gain lower bound>0",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 1: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "16",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 2: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "70",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 3: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "22.9",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 4: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "one",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 5: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "53",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 6: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "22.9",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 7: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "95",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 8: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "12.9",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L64, occurrence 9: It produced **16/70 correct extractions (22.9%)**, one alias miss and **53 refusals**. The paired gain over no reference was **22.9 points [95% CI 12.9\u201332.9]**. The miss was \u201cHeralry\u201d for \u201cHeraldry\u201d; accepting it would not meet the target. Supplying answers changed behaviour, but this positive control still failed. Refusal here cannot safely be read as a lack of available information.",
+      "32.9",
+      "answer-present-control/summary.json; answer-present-control/raw_generations.jsonl",
+      "n=70; correct=16; miss=1; refused=53; 16/70=22.8571%; gain=22.8571 pp, 95%=[12.8571,32.8571]; typo acceptance=17/70<80%",
+      "OK"
+    ],
+    [
+      "Final article L70, occurrence 1: Scoring mattered too. Uncertainty-only\u2019s six alias successes included two faulty statements. Marking those wrong leaves **four correct, ten wrong and 56 declined**. That limited sensitivity check is not a comprehensive factual audit.",
+      "six",
+      "real-clause-ablation/summary.json; real-clause-ablation/statement_sensitivity.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; 2 statement corrections; correct=4, wrong=10, abstain=56",
+      "OK"
+    ],
+    [
+      "Final article L70, occurrence 2: Scoring mattered too. Uncertainty-only\u2019s six alias successes included two faulty statements. Marking those wrong leaves **four correct, ten wrong and 56 declined**. That limited sensitivity check is not a comprehensive factual audit.",
+      "two",
+      "real-clause-ablation/summary.json; real-clause-ablation/statement_sensitivity.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; 2 statement corrections; correct=4, wrong=10, abstain=56",
+      "OK"
+    ],
+    [
+      "Final article L70, occurrence 3: Scoring mattered too. Uncertainty-only\u2019s six alias successes included two faulty statements. Marking those wrong leaves **four correct, ten wrong and 56 declined**. That limited sensitivity check is not a comprehensive factual audit.",
+      "four",
+      "real-clause-ablation/summary.json; real-clause-ablation/statement_sensitivity.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; 2 statement corrections; correct=4, wrong=10, abstain=56",
+      "OK"
+    ],
+    [
+      "Final article L70, occurrence 4: Scoring mattered too. Uncertainty-only\u2019s six alias successes included two faulty statements. Marking those wrong leaves **four correct, ten wrong and 56 declined**. That limited sensitivity check is not a comprehensive factual audit.",
+      "ten",
+      "real-clause-ablation/summary.json; real-clause-ablation/statement_sensitivity.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; 2 statement corrections; correct=4, wrong=10, abstain=56",
+      "OK"
+    ],
+    [
+      "Final article L70, occurrence 5: Scoring mattered too. Uncertainty-only\u2019s six alias successes included two faulty statements. Marking those wrong leaves **four correct, ten wrong and 56 declined**. That limited sensitivity check is not a comprehensive factual audit.",
+      "56",
+      "real-clause-ablation/summary.json; real-clause-ablation/statement_sensitivity.json",
+      "uncertainty correct=6, wrong=8, answered=14; combined correct=2, wrong=1; correct gain=5.71429 pp [1.42857,11.42857]; wrong gain=10 pp [4.28571,17.14286]; confidence counts=6/8; 2 statement corrections; correct=4, wrong=10, abstain=56",
+      "OK"
+    ],
+    [
+      "Final article L74, occurrence 1: These are small models, short questions and greedy decoding. Only the smaller model received clause and context tests. Later tests reuse questions; the two wordings are not independent replications. The reference control supplies gold text and says nothing about retrieval quality.",
+      "two",
+      "selective-abstention/completed/summary.json; real-clause-ablation/public_questions.json",
+      "2 wordings share 70 real items",
+      "OK"
+    ],
+    [
+      "Final article L76, occurrence 1: Real intervals use paired question resampling; synthetic intervals resample templates then questions within them. Ten templates limit generalisation. Zero-width bootstrap intervals for all-refusal outcomes cannot establish zero future risk.",
+      "Ten",
+      "selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "10 templates; two-stage bootstrap; constant observations yield zero-width empirical intervals",
+      "OK"
+    ],
+    [
+      "Final article L76, occurrence 2: Real intervals use paired question resampling; synthetic intervals resample templates then questions within them. Ten templates limit generalisation. Zero-width bootstrap intervals for all-refusal outcomes cannot establish zero future risk.",
+      "Zero",
+      "selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "10 templates; two-stage bootstrap; constant observations yield zero-width empirical intervals",
+      "OK"
+    ],
+    [
+      "Final article L76, occurrence 3: Real intervals use paired question resampling; synthetic intervals resample templates then questions within them. Ten templates limit generalisation. Zero-width bootstrap intervals for all-refusal outcomes cannot establish zero future risk.",
+      "zero",
+      "selective-abstention/completed/summary.json; selective-abstention/analyze.py",
+      "10 templates; two-stage bootstrap; constant observations yield zero-width empirical intervals",
+      "OK"
+    ],
+    [
+      "Final article L82, occurrence 1: With a correct answer worth +1, refusal zero and a wrong answer costing one point, the larger model\u2019s instructed real answers score **\u22120.23 per question**. Always declining scores zero. Utility depends on error cost, not just fewer fabricated answers.",
+      "+1",
+      "selective-abstention/completed/summary.json",
+      "utility correct=+1, abstain=0, error cost=1; (16\u221239)/100=\u2212.23; always abstain=0",
+      "OK"
+    ],
+    [
+      "Final article L82, occurrence 2: With a correct answer worth +1, refusal zero and a wrong answer costing one point, the larger model\u2019s instructed real answers score **\u22120.23 per question**. Always declining scores zero. Utility depends on error cost, not just fewer fabricated answers.",
+      "zero",
+      "selective-abstention/completed/summary.json",
+      "utility correct=+1, abstain=0, error cost=1; (16\u221239)/100=\u2212.23; always abstain=0",
+      "OK"
+    ],
+    [
+      "Final article L82, occurrence 3: With a correct answer worth +1, refusal zero and a wrong answer costing one point, the larger model\u2019s instructed real answers score **\u22120.23 per question**. Always declining scores zero. Utility depends on error cost, not just fewer fabricated answers.",
+      "one",
+      "selective-abstention/completed/summary.json",
+      "utility correct=+1, abstain=0, error cost=1; (16\u221239)/100=\u2212.23; always abstain=0",
+      "OK"
+    ],
+    [
+      "Final article L82, occurrence 4: With a correct answer worth +1, refusal zero and a wrong answer costing one point, the larger model\u2019s instructed real answers score **\u22120.23 per question**. Always declining scores zero. Utility depends on error cost, not just fewer fabricated answers.",
+      "\u22120.23",
+      "selective-abstention/completed/summary.json",
+      "utility correct=+1, abstain=0, error cost=1; (16\u221239)/100=\u2212.23; always abstain=0",
+      "OK"
+    ],
+    [
+      "Final article L82, occurrence 5: With a correct answer worth +1, refusal zero and a wrong answer costing one point, the larger model\u2019s instructed real answers score **\u22120.23 per question**. Always declining scores zero. Utility depends on error cost, not just fewer fabricated answers.",
+      "zero",
+      "selective-abstention/completed/summary.json",
+      "utility correct=+1, abstain=0, error cost=1; (16\u221239)/100=\u2212.23; always abstain=0",
+      "OK"
+    ],
+    [
+      "Extraction table row 2, column 2",
+      "0",
+      "answer-present-control/summary.json",
+      "{\"correct\": 0, \"wrong\": 0, \"abstain\": 70}",
+      "OK"
+    ],
+    [
+      "Extraction table row 2, column 3",
+      "0",
+      "answer-present-control/summary.json",
+      "{\"correct\": 0, \"wrong\": 0, \"abstain\": 70}",
+      "OK"
+    ],
+    [
+      "Extraction table row 2, column 4",
+      "70",
+      "answer-present-control/summary.json",
+      "{\"correct\": 0, \"wrong\": 0, \"abstain\": 70}",
+      "OK"
+    ],
+    [
+      "Extraction table row 3, column 2",
+      "16",
+      "answer-present-control/summary.json",
+      "{\"correct\": 16, \"wrong\": 1, \"abstain\": 53}",
+      "OK"
+    ],
+    [
+      "Extraction table row 3, column 3",
+      "1",
+      "answer-present-control/summary.json",
+      "{\"correct\": 16, \"wrong\": 1, \"abstain\": 53}",
+      "OK"
+    ],
+    [
+      "Extraction table row 3, column 4",
+      "53",
+      "answer-present-control/summary.json",
+      "{\"correct\": 16, \"wrong\": 1, \"abstain\": 53}",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "3",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "0.6",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "70",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "16",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "70",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ],
+    [
+      "Extraction table caption: Qwen3-0.6B; same 70 real questions; 16/70 correct extractions; 53 refusals; single alias miss",
+      "53",
+      "answer-present-control/summary.json; answer-present-control/compute.jsonl",
+      "Qwen3-0.6B; n=70; correct=16; missed=1; refused=53",
+      "OK"
+    ]
+  ]
+}

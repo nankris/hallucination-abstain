@@ -1,0 +1,5 @@
+Instruction,Correct,Wrong,Declined,Answered
+Plain,12,56,2,68
+Both clauses,2,1,67,3
+Uncertainty only,6,8,56,14
+Existence only,0,0,70,0

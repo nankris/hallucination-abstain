@@ -1,0 +1,4 @@
+Wrong-answer cost,Plain,Instruction,Random rejection,Always abstain
+0.1,0.1310,0.1210,0.0721,0.0000
+0.25,0.0125,0.0625,0.0069,0.0000
+1,-0.5800,-0.2300,-0.3190,0.0000
